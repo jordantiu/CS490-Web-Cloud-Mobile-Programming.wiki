@@ -11,12 +11,25 @@ Throughout this class, we will be using JetBrains Webstorm as our primary IDE fo
 #### Creation of Github Repository
 
 <kbd> ![](https://raw.githubusercontent.com/jordantiu/CS490-Web-Cloud-Mobile-Programming/master/Module1_ICP1/Documentation/Github_Folders.PNG) </kbd>
+
 All source code and documentation will be pushed to a repository on GitHub. The documentation folder in each ICP assignment will contain various screenshots/images used in the respective assignment. The Source folder will contain all source code. 
 
 #### Creation of GitHub wiki Page
 <kbd> ![](https://raw.githubusercontent.com/jordantiu/CS490-Web-Cloud-Mobile-Programming/master/Module1_ICP1/Documentation/Github_Wiki.PNG) </kbd>
 ICP assignments and lab projects can be navigated through the provided wiki page.
 
+## In Class Exercise: HTML Task
+
+In this exercise, an html documented titled "index.html" will be used to demonstrate HTML (HyperText Markup Language) programming language which allows us to form the basic structure of a web page.
+
+The page should contain paragraphs, headings, unordered list, an ordered list, at least two div & span elements, at least four block and inline elements.  The screenshots stored in documentation should be displayed as images at appropriate locations in the html file and should be clickable i.e. when you click the image, it should redirect you to the location of the image in the documentation in a new tab. The page should also include a relevant YouTube video   
+-The video should have controls like play, pause, etc.   
+
+
+
+## In Class Exercise: CSS Task
+
+In this exercise, we will be demonstrating the use of cascading style sheets (CSS). The primary function of CSS is to describe how HTML elements should be displayed.
 
 
 # THIS IS OTHER EXAMPLE STUFF
