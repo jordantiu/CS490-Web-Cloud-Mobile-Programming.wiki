@@ -1,3 +1,5 @@
+[Link to Documentation & Source Folder](https://github.com/jordantiu/CS490-Web-Cloud-Mobile-Programming/tree/master/Module1_ICP1)
+
 ## In Class Programming Overview: 
 In this in class programming exercise, we are introduced to the various tools that will be used throughout the course as well as an introduction to the various elements associated with HTML and CSS.
 
