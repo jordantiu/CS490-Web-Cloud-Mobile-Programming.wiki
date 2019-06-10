@@ -11,15 +11,13 @@ In this in class programming exercise, we are introduced to the various tools th
 ## In class Exercise:
 
 ### Calculator Task:
-In this exercise, we will be using the class provided code that demonstrates and can perform all the basic arithmetic operations using basic JavaScript (loops, conditions, switch statements). In this exercise, group team number 1 implements stylistic changes to the calculator application. For example, font type, colors of buttons, as well as margin/padding changes were added to the new design of the calculator. Also, elements of RWD were added to the .css file. For example, the width of the calculator and buttons will adjust according to the horizontal pixel size of the browser. Screenshots demonstrating these features shown below:
+In this exercise, we will be using the class provided code that demonstrates and can perform all the basic arithmetic operations using basic JavaScript (loops, conditions, switch statements). In this exercise, stylistic changes to the are implemented to the class provided calculator application. For example, font type, colors of buttons, as well as margin/padding changes were added to the new design of the calculator. Also, elements of RWD were added to the .css file. For example, the width of the calculator and buttons will adjust according to the horizontal pixel size of the browser. Screenshots demonstrating these features shown below:
 
-<kbd>
-![](https://raw.githubusercontent.com/jordantiu/CS490-Web-Cloud-Mobile-Programming/master/Module1_ICP2/Documentation/calc-large.png)
-</kbd>
+#### Calculator application with a larger horizontal pixel width of browser:
+<kbd>![](https://raw.githubusercontent.com/jordantiu/CS490-Web-Cloud-Mobile-Programming/master/Module1_ICP2/Documentation/calc-large.png)</kbd>
 
-<kbd>
-https://raw.githubusercontent.com/jordantiu/CS490-Web-Cloud-Mobile-Programming/master/Module1_ICP2/Documentation/calc-small.png
-</kbd>
+#### Calculator application with a smaller horizontal pixel width of browser:
+<kbd>![](https://raw.githubusercontent.com/jordantiu/CS490-Web-Cloud-Mobile-Programming/master/Module1_ICP2/Documentation/calc-small.png)</kbd>
 
 Also, we included some elements of RWD
 
