@@ -5,12 +5,14 @@ In this in class programming exercise, we are introduced to the various tools th
 
 ### HTML Task:
 
-#### Installation of WebStorm & Creation of Github Repository
+#### Installation of WebStorm
 ![](https://raw.githubusercontent.com/jordantiu/CS490-Web-Cloud-Mobile-Programming/master/Module1_ICP1/Documentation/Webstorm.png)
 
 Throughout this class, we will be using JetBrains Webstorm as our primary IDE for all in class programming exercises as well as lab projects.
 
-All source code and documentation will be pushed to a repository on github.com
+#### Creation of Github Repository
+
+All source code and documentation will be pushed to a repository on GitHub. The documentation folder in each ICP assignment will contain various screenshots/images used in the respective assignment. The Source folder will contain all source code. ICP assignments and lab projects can be navigated through the provided wiki page.
 
 
 1. Show that you have WebStorm installed on your machine.
