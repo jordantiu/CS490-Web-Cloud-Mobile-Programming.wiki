@@ -37,24 +37,9 @@ A YouTube link is embedded into the page that allows the user to play and pause 
 
 In this exercise, we will be demonstrating the use of cascading style sheets (CSS). The primary function of CSS is to describe how HTML elements should be displayed. Using the class provided source code, we will make changes to the source code by adding the notifications icon and your image to the corner of the page as well as a recently opened tabs button below the google search bar. Currently, clicking on any of those buttons does not have any assigned function, but serves to setup the framework of the site.
 
+#### Class provided example:
 <kdb> ![](https://raw.githubusercontent.com/jordantiu/CS490-Web-Cloud-Mobile-Programming/master/Module1_ICP1/Documentation/ToDo.png) </kbd>
 
-Class provided example.
 
+#### Modified final version:
 <kbd> ![](https://raw.githubusercontent.com/jordantiu/CS490-Web-Cloud-Mobile-Programming/master/Module1_ICP1/Documentation/Google_Mockup_Final.PNG)</kbd>
-
-Final design changes.
-
-
-# THIS IS OTHER EXAMPLE STUFF
-1. Show that you have WebStorm installed on your machine.
-2. Create GitHub Account. Create a repository in remote GitHub. Clone it to local machine. Create 2 (Source and Documentation) directories in local GitHub  
-3. Take screenshots of a repository creation and put them in the documentation folder in the local repository and sync it to remote repository  
-4. Create an html document named “index.html” and place it in the source folder. Inside the html document write a report explaining what you did during the creation of the Git repository with screenshots included as images. The page should contain paragraphs, headings, unordered list, an ordered list, at least two div & span elements, at least four block and inline elements.  The screenshots stored in documentation should be displayed as images at appropriate locations in the html file and should be clickable i.e. when you click the image, it should redirect you to the location of the image in the documentation in a new tab. The page should also include a relevant YouTube video   
--The video should have controls like play, pause, etc.   
-5.	Sync both local repository with the source and documentation folders with the remote repository.
-
-### CSS Task
-Add to Google  
-•	Download the Source Code and run the starter code given in the In-Class folder with Webstorm
-•	Add the notifications icon and your image in the corner of the page and the recently opened tabs below the search bars of google as shown in this image 
