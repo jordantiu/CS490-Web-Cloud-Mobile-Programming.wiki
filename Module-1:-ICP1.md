@@ -12,7 +12,12 @@ Throughout this class, we will be using JetBrains Webstorm as our primary IDE fo
 
 #### Creation of Github Repository
 
-All source code and documentation will be pushed to a repository on GitHub. The documentation folder in each ICP assignment will contain various screenshots/images used in the respective assignment. The Source folder will contain all source code. ICP assignments and lab projects can be navigated through the provided wiki page.
+![](https://raw.githubusercontent.com/jordantiu/CS490-Web-Cloud-Mobile-Programming/master/Module1_ICP1/Documentation/Github_Folders.PNG)
+All source code and documentation will be pushed to a repository on GitHub. The documentation folder in each ICP assignment will contain various screenshots/images used in the respective assignment. The Source folder will contain all source code. 
+
+https://raw.githubusercontent.com/jordantiu/CS490-Web-Cloud-Mobile-Programming/master/Module1_ICP1/Documentation/Github_Wiki.PNG
+
+ICP assignments and lab projects can be navigated through the provided wiki page.
 
 
 1. Show that you have WebStorm installed on your machine.
