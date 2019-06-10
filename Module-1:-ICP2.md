@@ -15,7 +15,7 @@ In this exercise, we will be using the class provided code that demonstrates and
 <kbd>![](https://raw.githubusercontent.com/jordantiu/CS490-Web-Cloud-Mobile-Programming/master/Module1_ICP2/Documentation/calc-small.png)</kbd>
 
 ## RWD Task
-In this exercise, we are creating a page similar to the mockup provided in class. The header of the file is made of a row with two columns, with the image column given a 20% width and the text given an 80% in size. The HTML image is set to 100% width, meaning it will always take up 100 of the screen width. With the featured work section, each image is a row of 3 columns with each given a 33.33% width. The text portion located below the image is within a div containing the app name and hyperlink. Below are screenshots of the same web page at different browser sizes:
+In this exercise, we are creating a page similar to the mockup html page example provided by the instructor. The header of the file is made of a row with two columns, with the image column given a 20% width and the text given an 80% in size. The HTML image is set to 100% width, meaning it will always take up 100% of the screen width. With the featured work section, each image is a row of 3 columns with each given a 33.33% width. The text portion located below the image is within a div containing the app name and hyperlink. Below are screenshots of the same web page at different browser sizes:
 
 ### Small Browser Width Example:
 <kbd> ![](https://raw.githubusercontent.com/jordantiu/CS490-Web-Cloud-Mobile-Programming/master/Module1_ICP2/Documentation/rwd-small.png)</kbd>
