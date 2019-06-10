@@ -35,7 +35,15 @@ A YouTube link is embedded into the page that allows the user to play and pause 
 
 ## In Class Exercise: CSS Task
 
-In this exercise, we will be demonstrating the use of cascading style sheets (CSS). The primary function of CSS is to describe how HTML elements should be displayed.
+In this exercise, we will be demonstrating the use of cascading style sheets (CSS). The primary function of CSS is to describe how HTML elements should be displayed. Using the class provided source code, we will make changes to the source code by adding the notifications icon and your image to the corner of the page as well as a recently opened tabs button below the google search bar. Currently, clicking on any of those buttons does not have any assigned function, but serves to setup the framework of the site.
+
+<kdb> ![](https://raw.githubusercontent.com/jordantiu/CS490-Web-Cloud-Mobile-Programming/master/Module1_ICP1/Documentation/ToDo.png) </kbd>
+
+Class provided example.
+
+<kbd> ![](https://raw.githubusercontent.com/jordantiu/CS490-Web-Cloud-Mobile-Programming/master/Module1_ICP1/Documentation/Google_Mockup_Final.PNG)</kbd>
+
+Final design changes.
 
 
 # THIS IS OTHER EXAMPLE STUFF
