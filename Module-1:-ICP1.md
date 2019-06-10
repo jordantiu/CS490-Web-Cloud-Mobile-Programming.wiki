@@ -1,12 +1,12 @@
 ## In Class Programming Overview: 
-Introduction to the tools that will be used in the course along with discussion on HTML and CSS.
-
-## Programming Elements: 
 In this in class programming exercise, we are introduced to the various tools that will be used throughout the course as well as an introduction to the various elements associated with HTML and CSS.
 
-## In class Exercise:
+## In Class Exercise:
 
 ### HTML Task:
+
+#### Installation of WebStorm & Creation of Github Repository
+
 1. Show that you have WebStorm installed on your machine.
 2. Create GitHub Account. Create a repository in remote GitHub. Clone it to local machine. Create 2 (Source and Documentation) directories in local GitHub  
 3. Take screenshots of a repository creation and put them in the documentation folder in the local repository and sync it to remote repository  
