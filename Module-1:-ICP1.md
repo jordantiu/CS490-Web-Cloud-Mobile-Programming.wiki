@@ -22,9 +22,13 @@ ICP assignments and lab projects can be navigated through the provided wiki page
 
 ## In Class Exercise: HTML Task
 
-In this exercise, an html documented titled "index.html" will be used to demonstrate HTML (HyperText Markup Language) programming language which allows us to form the basic structure of a web page.
+In this exercise, an html documented titled "index.html" will be used to demonstrate HTML (HyperText Markup Language) programming language which allows us to form the basic structure of a web page. Below are screenshots of this html page with a brief explanation.
+
+<kbd>![](https://raw.githubusercontent.com/jordantiu/CS490-Web-Cloud-Mobile-Programming/master/Module1_ICP1/Documentation/webpage1.PNG)</kbd>
 
 This basic web page demonstrates the use of paragraphs, headings, an unordered list, an ordered list, at least two div & span elements and four block and inline elements. The image links that show the github repository as well as the wiki page will redirect the user to that specific web page in a new tab in the web browser.
+
+<kbd> ![](https://raw.githubusercontent.com/jordantiu/CS490-Web-Cloud-Mobile-Programming/master/Module1_ICP1/Documentation/webpage2.PNG) </kbd>
 
 A YouTube link is embedded into the page that allows the user to play and pause a video about a GitHub tutorial.
 
