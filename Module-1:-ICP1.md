@@ -6,6 +6,12 @@ In this in class programming exercise, we are introduced to the various tools th
 ### HTML Task:
 
 #### Installation of WebStorm & Creation of Github Repository
+![](https://raw.githubusercontent.com/jordantiu/CS490-Web-Cloud-Mobile-Programming/master/Module1_ICP1/Documentation/Webstorm.png)
+
+Throughout this class, we will be using JetBrains Webstorm as our primary IDE for all in class programming exercises as well as lab projects.
+
+All source code and documentation will be pushed to a repository on github.com
+
 
 1. Show that you have WebStorm installed on your machine.
 2. Create GitHub Account. Create a repository in remote GitHub. Clone it to local machine. Create 2 (Source and Documentation) directories in local GitHub  
