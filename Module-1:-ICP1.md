@@ -1,9 +1,7 @@
 ## In Class Programming Overview: 
 In this in class programming exercise, we are introduced to the various tools that will be used throughout the course as well as an introduction to the various elements associated with HTML and CSS.
 
-## In Class Exercise:
-
-### Setup:
+## Setup
 
 #### Installation of WebStorm
 ![](https://raw.githubusercontent.com/jordantiu/CS490-Web-Cloud-Mobile-Programming/master/Module1_ICP1/Documentation/Webstorm.png)
@@ -15,10 +13,13 @@ Throughout this class, we will be using JetBrains Webstorm as our primary IDE fo
 <kbd> ![](https://raw.githubusercontent.com/jordantiu/CS490-Web-Cloud-Mobile-Programming/master/Module1_ICP1/Documentation/Github_Folders.PNG) </kbd>
 All source code and documentation will be pushed to a repository on GitHub. The documentation folder in each ICP assignment will contain various screenshots/images used in the respective assignment. The Source folder will contain all source code. 
 
-ICP assignments and lab projects can be navigated through the provided wiki page.
+#### Creation of GitHub wiki Page
 <kbd> ![](https://raw.githubusercontent.com/jordantiu/CS490-Web-Cloud-Mobile-Programming/master/Module1_ICP1/Documentation/Github_Wiki.PNG) </kbd>
+ICP assignments and lab projects can be navigated through the provided wiki page.
 
 
+
+# THIS IS OTHER EXAMPLE STUFF
 1. Show that you have WebStorm installed on your machine.
 2. Create GitHub Account. Create a repository in remote GitHub. Clone it to local machine. Create 2 (Source and Documentation) directories in local GitHub  
 3. Take screenshots of a repository creation and put them in the documentation folder in the local repository and sync it to remote repository  
