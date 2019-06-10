@@ -1,8 +1,8 @@
 
-# I. Module1_ICP1: Introduction
+# I. HTML, CSS, BOOTSTRAP
 
 ## In Class Programming Overview: 
-Introduction to the tools that will be used in the course along with discussion on HTML and CSS.
+In this programming exercise, we will be covering the basics of bootstrap, the grid layout in bootstrap, the fundamentals of RWD(Responsive Web Design) and JavaScript.
 
 ## Programming Elements: 
 In this in class programming exercise, we are introduced to the various tools that will be used throughout the course as well as an introduction to the various elements associated with HTML and CSS.
