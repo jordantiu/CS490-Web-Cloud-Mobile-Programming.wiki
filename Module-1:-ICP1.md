@@ -3,7 +3,7 @@ In this in class programming exercise, we are introduced to the various tools th
 
 ## In Class Exercise:
 
-### HTML Task:
+### Setup:
 
 #### Installation of WebStorm
 ![](https://raw.githubusercontent.com/jordantiu/CS490-Web-Cloud-Mobile-Programming/master/Module1_ICP1/Documentation/Webstorm.png)
