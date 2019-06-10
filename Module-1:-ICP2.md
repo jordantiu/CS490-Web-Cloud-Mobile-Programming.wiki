@@ -2,7 +2,7 @@
 
 # HTML, CSS, BOOTSTRAP
 
-## In Class Programming Overview: 
+## In Class Programming Overview
 In this programming exercise, we will be covering the basics of bootstrap, the grid layout in bootstrap, the fundamentals of RWD(Responsive Web Design) and JavaScript.
 
 ## Calculator Task
