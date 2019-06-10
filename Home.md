@@ -1,6 +1,6 @@
 # CS490-Web-Cloud-Mobile-Programming Wiki Links
 
-Navigate to desired page tab located to the right.
+Use the navigation tabs to the right to selected desired In Class Programming (ICP) exercise. Summary topics summarized below:
 
 ## Module 1:Web/Cloud Programming:
 * ICP1: Introduction to the tools that will be used in the course along with discussion on HTML and CSS.
