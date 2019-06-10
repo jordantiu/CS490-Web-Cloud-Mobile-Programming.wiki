@@ -22,4 +22,4 @@ In this exercise, we are creating a page similar to the mockup html page example
 ### Medium Browser Width Example:
 <kbd> ![](https://raw.githubusercontent.com/jordantiu/CS490-Web-Cloud-Mobile-Programming/master/Module1_ICP2/Documentation/rwd-medium.png)</kbd>
 ### Large Browser Width Example:
-<kbd> ![](https://raw.githubusercontent.com/jordantiu/CS490-Web-Cloud-Mobile-Programming/master/Module1_ICP2/Documentation/rwd-large.png)</kbd>
+<kbd> ![](https://raw.githubusercontent.com/jordantiu/CS490-Web-Cloud-Mobile-Programming/master/Module1_ICP2/Documentation/rwd-large.png)![](https://raw.githubusercontent.com/jordantiu/CS490-Web-Cloud-Mobile-Programming/master/Module1_ICP2/Documentation/rwd-large-2.png)</kbd>
