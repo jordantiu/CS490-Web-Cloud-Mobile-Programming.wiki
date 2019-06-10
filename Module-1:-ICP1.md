@@ -30,7 +30,7 @@ This basic web page demonstrates the use of paragraphs, headings, an unordered l
 
 <kbd> ![](https://raw.githubusercontent.com/jordantiu/CS490-Web-Cloud-Mobile-Programming/master/Module1_ICP1/Documentation/webpage2.PNG) </kbd>
 
-A YouTube link is embedded into the page that allows the user to play and pause a video about a GitHub tutorial.
+A YouTube link is embedded into the page that allows the user to play and pause a video about a GitHub tutorial. 4 inline elements that links to different YouTube video tutorials is demonstrated here.
 
 
 ## In Class Exercise: CSS Task
