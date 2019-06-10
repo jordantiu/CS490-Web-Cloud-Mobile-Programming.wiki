@@ -1,12 +1,11 @@
 
 # I. Module1_ICP1: Introduction
 
-## Lesson Overview 
+## In Class Programming Overview: 
 Introduction to the tools that will be used in the course along with discussion on HTML and CSS.
-## Use Case Description: 
-Installation of WebStorm, GitHub Account, Simple html Page, Google Homepage
+
 ## Programming Elements: 
-HTML, CSS
+In this in class programming exercise, we are introduced to the various tools that will be used throughout the course as well as an introduction to the various elements associated with HTML and CSS.
 
 ## In class Exercise:
 
