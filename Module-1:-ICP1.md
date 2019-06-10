@@ -1,5 +1,5 @@
 
-# Module1_ICP1: Introduction
+Introduction:
 
 ## In Class Programming Overview: 
 Introduction to the tools that will be used in the course along with discussion on HTML and CSS.
