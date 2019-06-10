@@ -22,9 +22,9 @@ ICP assignments and lab projects can be navigated through the provided wiki page
 
 In this exercise, an html documented titled "index.html" will be used to demonstrate HTML (HyperText Markup Language) programming language which allows us to form the basic structure of a web page.
 
-The page should contain paragraphs, headings, unordered list, an ordered list, at least two div & span elements, at least four block and inline elements.  The screenshots stored in documentation should be displayed as images at appropriate locations in the html file and should be clickable i.e. when you click the image, it should redirect you to the location of the image in the documentation in a new tab. The page should also include a relevant YouTube video   
--The video should have controls like play, pause, etc.   
+This basic web page demonstrates the use of paragraphs, headings, an unordered list, an ordered list, at least two div & span elements and four block and inline elements. The image links that show the github repository as well as the wiki page will redirect the user to that specific web page in a new tab in the web browser.
 
+A YouTube link is embedded into the page that allows the user to play and pause a video about a GitHub tutorial.
 
 
 ## In Class Exercise: CSS Task
